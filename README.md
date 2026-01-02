@@ -1,6 +1,6 @@
-# Dino Runner - Mountain Adventure
+# Dino Runner - Forest Adventure
 
-A pixelated side-scrolling game where you guide a T-Rex through a mountain landscape, avoiding obstacles and trying to achieve the highest score.
+A pixelated side-scrolling game where you guide a T-Rex through a beautiful forest landscape, avoiding obstacles and trying to achieve the highest score.
 
 ## Features
 

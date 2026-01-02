@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.game-container {
+    position: relative;
+    background: #f7f7f7;
+    border-radius: 10px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+#game-canvas {
+    display: block;
+    background: linear-gradient(to bottom, #87CEEB 0%, #98D8E8 30%, #B8E6D8 60%, #D4E8C8 70%, #5d4037 70%, #4e342e 100%);
+}
+
+.game-header {
+    background: #2c3e50;
+    padding: 15px 20px;
+    color: white;
+}
+
+.score-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.score-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.score-item .label {
+    color: #ecf0f1;
+    font-size: 14px;
+}
+
+.score-item span:last-child {
+    color: #f39c12;
+    font-size: 20px;
+}
+
+.game-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.game-overlay.hidden {
+    display: none;
+}
+
+.overlay-content {
+    text-align: center;
+    color: white;
+    padding: 40px;
+    background: rgba(44, 62, 80, 0.95);
+    border-radius: 10px;
+    border: 3px solid #f39c12;
+}
+
+.overlay-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #f39c12;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.overlay-content p {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #ecf0f1;
+}
+
+#final-score {
+    color: #f39c12;
+    font-size: 24px;
+    font-weight: bold;
+}
+
